@@ -14,7 +14,7 @@
     "test": "tsx src/agentConfig.test.ts"
   },
   "devDependencies": {
-    "tsx": "^4.23.12",
+    "tsx": "^4.23.16",
     "typescript": "^5.8.3"
   }
 }
